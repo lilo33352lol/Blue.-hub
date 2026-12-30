@@ -1,0 +1,48 @@
+# Blue Draft — Roadmap
+
+Our development roadmap.
+
+## Phase 1 — Foundation
+- [ ] Set up the project structure.
+- [ ] Create the main application window.
+- [ ] Implement the basic user interface.
+- [ ] Create the document system.
+- [ ] Implement canvas rendering.
+- [ ] Add project saving and loading.
+
+## Phase 2 — Drawing Tools
+- [ ] Brush tool.
+- [ ] Eraser tool.
+- [ ] Pen tool.
+- [ ] Shape tools.
+- [ ] Selection and movement tools.
+- [ ] Color picker.
+
+## Phase 3 — Advanced Editing
+- [ ] Layer management.
+- [ ] Brush customization.
+- [ ] Gradients.
+- [ ] Masks.
+- [ ] Filters and effects.
+- [ ] Text editing.
+
+## Phase 4 — Professional Features
+- [ ] Vector graphics.
+- [ ] CMYK color support.
+- [ ] Multi-page documents.
+- [ ] PDF export.
+- [ ] Print preparation.
+
+## Phase 5 — Cross-Platform
+- [ ] Windows release.
+- [ ] Linux support.
+- [ ] macOS support.
+- [ ] Android version.
+- [ ] iOS version.
+
+## Project Philosophy
+- Free forever.
+- Open source.
+- No subscriptions.
+- No premium restrictions.
+- No mandatory accounts.
